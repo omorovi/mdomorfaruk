@@ -1,2 +1,2 @@
-# Md Omor Faruk — Academic Portfolio
+# Md Omor Faruk - Academic Portfolio
 
