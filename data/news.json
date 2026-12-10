@@ -14,7 +14,12 @@
         "caption": ""
       }
     ],
-    "links": [],
+    "links": [
+      {
+        "label": "",
+        "url": "https://2026.ieee-cars.org/program/3mt"
+      }
+    ],
     "id": "2026-10-26-national-cae-r-cybersecurity-phd-3-minu"
   }
 ]
