@@ -30,5 +30,13 @@
     "description": "Plant phenotyping in precision agriculture increasingly demands high-fidelity three-dimensional reconstruction to monitor crop health, estimate biomass, and quantify morphological traits including plant height, leaf volume, and canopy structure. Traditional two-dimensional imaging approaches are labor-intensive and fail to capture complex plant architectures, while LiDAR and structured-light systems remain expensive and difficult for greenhouse deployment. Existing pipelines are further constrained by single-view occlusion, and multi-view methods typically require external labels or hand-engineered descriptors that lack scene-specific adaptability. This paper presents three integrated contributions toward automated strawberry (Fragaria × ananassa) phenotyping. First, a complete 3DGS reconstruction pipeline is evaluated across 38 plant samples using PSNR, SSIM, L1, and LPIPS. Second, ACL-3DGS (Adaptive Correspondence Learning for 3D Gaussian Splatting) is introduced–a scene-adaptive multi-view registration pipeline that stitches independently trained 3DGS reconstructions from three camera viewpoints into a coherent whole-plant model without external labels or pre-trained descriptors. A dual-head PointNet descriptor is trained self-supervisedly from the input scene and integrated within a four-stage correspondence funnel-overlap-guided filtering, mutual nearest-neighbor matching with Lowe’s ratio test, spatial consistency pre-verification, and multi-restart RANSAC with ICP verification-to initialize multi-scale ICP refinement and pose graph optimization. The pipeline increased point-cloud density by 2.93× over single-view baselines and improved completeness in occluded regions including stems, petioles, and leaf undersides. Third, a height-estimation framework applied to SOR-cleaned point clouds with metric scaling via pot-rim fitting achieves relative errors of 3.04%–13.41%. These results establish scene-adaptive correspondence learning as a scalable, low-cost, and non-invasive foundation for automated plant phenotyping in controlled-environment agriculture.",
     "link": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7303183",
     "image": ""
+  },
+  {
+    "title": "Safety-Guided Diffusion Policies for Robust Automated Greenhouse Climate Control under Model Mismatch",
+    "label": "Under Preparation For Submission",
+    "period": "",
+    "description": "",
+    "link": "",
+    "image": ""
   }
 ]
